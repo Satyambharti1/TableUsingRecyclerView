@@ -1,0 +1,21 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:layout_width="80dp"
+    android:layout_height="wrap_content"
+    android:padding="4dp">
+
+    <TextView
+        android:id="@+id/txtColorHeaderName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:textStyle="bold"/>
+
+    <View
+        android:id="@+id/viewColorHeaderSwatch"
+        android:layout_width="28dp"
+        android:layout_height="28dp"
+        android:background="#AAAAAA"
+        android:layout_marginTop="4dp"/>
+</LinearLayout>

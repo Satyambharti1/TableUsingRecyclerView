@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="8dp">
+
+    <!-- HEADER ROW -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <!-- Size header -->
+        <TextView
+            android:id="@+id/txtSizeHeader"
+            android:layout_width="80dp"
+            android:layout_height="wrap_content"
+            android:text="Size"
+            android:gravity="center"
+            android:textStyle="bold"
+            android:textSize="14sp"/>
+
+        <!-- Color header horizontal -->
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/colorHeaderRV"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="50dp"
+            android:orientation="horizontal"/>
+    </LinearLayout>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="#CCCCCC"
+        android:layout_marginVertical="6dp"/>
+
+    <!-- BODY -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/sizeRowsRV"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"/>
+
+</LinearLayout>
